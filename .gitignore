@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+.vs/
+
+# App settings with secrets
+appsettings.json
+appsettings.*.json
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# Rider/JetBrains
+.idea/
+*.sln.iml
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
