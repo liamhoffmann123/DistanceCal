@@ -1,0 +1,58 @@
+08:57:48 === ActualDistance Job Starting ===
+08:57:48 Config loaded.
+08:57:48 RouteDate (SA): 2026-03-22
+08:57:48 Window: 2026-03-22 00:00 -> 2026-03-23 00:00
+08:57:48 
+08:57:48 Connecting to database...
+08:57:49 Connected. Fetching companies...
+08:57:49 Found 45 active companies.
+08:57:50 dd668192-8aaa-457f-8458-03a8e42ce0e3 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:57:51 730ce80b-3b96-40fb-a2f2-050c3925601e Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:57:51 df7dd3c3-65c5-4f65-8d4d-064d9017d54b Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:57:52 3e0c0093-4495-44e3-8fcd-087b9979784e Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:57:52 09e8543f-d388-42b5-a9d8-11c0c255b7df Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:57:53 3ff71c1d-772b-45c6-8dba-11cc0e81a9b3 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:57:53 df2174d5-ca38-45e3-a322-1377171795ad Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:57:54 c97f2046-e14e-4b40-a1d9-170d88dc54e6 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:57:54 967b0970-38b5-4376-83aa-1a8ad10951a4 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:57:55 0b96807c-df7b-496a-a65b-2196b01915c5 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:03 d9a0c848-8bc8-4915-8821-2bf56bec29d8 Devices=1 Computed=0 Updated=0 NoPoints=1 Failed=0 CostingUpserts=252
+08:58:08 de10f832-20ce-4030-a0c2-2c8e2090b031 Devices=1 Computed=0 Updated=0 NoPoints=1 Failed=0 CostingUpserts=195
+08:58:08 5b9402b8-89ef-471d-abce-2f6ce10310d0 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:08 904f60a0-db3d-4060-b44d-3aa06d0b27e7 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:08 587f8cae-133c-467e-8cf8-40961fc6f5ed Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:09 9fd6bdc0-de8d-491e-9b18-41954d9de789 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:09 c6ce408e-2685-43e2-84fb-4b3f801e1b08 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:09 106883de-9535-4372-87d1-551a5706e9b4 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:09 79e5c47d-5733-4ed9-94e5-56aa0d084985 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:09 fe17c388-a518-4291-a2f5-5bb5a0f44fbb Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:09 87032e06-a36e-4e32-ad2c-6002284d244c Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:09 a49ec610-42ea-439e-87bc-6a616ee08233 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:09 f0691995-92fe-4db0-bfbf-7152299e03c5 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:10 915b14a8-6abb-4c2c-a1bf-76aad5a1a194 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:10 792de59a-cf6d-4970-ae26-7a7887f0c6d0 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:23 32f06225-03d9-4932-88aa-83fc84340175 Devices=1 Computed=0 Updated=0 NoPoints=1 Failed=0 CostingUpserts=497
+08:58:23 aa486fef-441a-43d1-bb3e-8b3a63d746d4 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:44 85aa363b-f730-4751-85c3-8fd926090dd5 Devices=3 Computed=0 Updated=0 NoPoints=3 Failed=0 CostingUpserts=695
+08:58:45 c1338c16-e878-428b-bea2-9e027808d085 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:50 0dfc9c59-8bb1-4d79-9a2c-9fcc38202cf5 Devices=1 Computed=1 Updated=1 NoPoints=0 Failed=0 CostingUpserts=95
+08:58:50 bb32f52c-95b3-4c2c-bdac-a60b819cd4e6 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:50 5a498065-d88f-4fce-93d7-b41c7f8048d2 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:50 2d2cd9eb-f32c-4ce6-b0fe-b6b6e4fa1146 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:51 a0095f65-bc40-4875-abed-c5d062019291 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:51 d3122cee-792b-4032-8d6c-d178fa452de2 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:51 7aacbb63-f829-4ea0-9339-d2bb0d3799f3 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:51 9a3152b4-86d5-4981-b369-d70b0aa46890 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:51 c81c8f33-a9ff-4b8b-a3ba-d9356153c3dd Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:57 b61843ec-0a20-4b25-a934-df9e7f31cadd Devices=7 Computed=0 Updated=0 NoPoints=7 Failed=0 CostingUpserts=118
+08:58:58 5a77a5a9-9683-4d82-856b-e3a5b25b7998 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:58:58 e2f9ff92-38e1-4f27-a460-ea12589b6f22 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:59:31 d2fe3b8f-c7f5-470d-89b4-ef32ac6a9a52 Devices=1 Computed=0 Updated=0 NoPoints=1 Failed=0 CostingUpserts=1275
+08:59:31 0f182c3b-4f27-4fce-b323-f059a8ebcd2d Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:59:35 10bf1ad2-8e91-4496-9e9d-f31a270e403c Devices=1 Computed=1 Updated=1 NoPoints=0 Failed=0 CostingUpserts=92
+08:59:35 f219daac-7a50-4dc2-8da0-fe35ed814876 Devices=0 Computed=0 Updated=0 NoPoints=0 Failed=0 CostingUpserts=0
+08:59:35 
+08:59:35 DONE
+08:59:35 Total Devices=16 Computed=2 Updated=2 NoPoints=14 Failed=0 CostingUpserts=3219
+08:59:35 
+08:59:35 RESULT: SUCCESS
